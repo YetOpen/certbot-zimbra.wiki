@@ -42,3 +42,7 @@ zmprov md <YOUR MAIN DOMAIN> zimbraPublicServiceProtocol https
 zmprov mcf zimbraPublicServiceHostname `zmhostname`
 zmmailboxdctl restart
 ```
+
+## Credits
+
+This list was originally posted by @lovelord83 on [issue 90](https://github.com/YetOpen/certbot-zimbra/issues/90#issuecomment-523832878)
